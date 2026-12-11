@@ -1,0 +1,177 @@
+# Material 3 Expressive Design Studio — описание экрана
+# Элементы идут снизу вверх: последний элемент лежит сверху всех слоёв
+# Собрано: 2026-12-11T23:33:24.291Z
+
+project:
+  name: "Новый проект MD3"
+  id: "proj_1797026208859_qlf5"
+  updated: "2026-12-11T23:32:41.068Z"
+artboard:
+  width: 340
+  height: 660
+  bg: "#211D21"
+  radius: 32
+elements:
+  - id: "el_1797026257186_yqr"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "card"
+    name: "Карточка MD3"
+    title: "Material You"
+    subtitle: "Адаптивный дизайн-блок"
+    x: 18
+    y: 556
+    w: 304
+    h: 85
+    bgColor: "#2B2930"
+    radius: 24
+  - id: "el_1797026292524_rb2"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "player_btn"
+    name: "Кнопка плеера"
+    playing: false
+    x: 134
+    y: 294
+    w: 72
+    h: 72
+    bgColor: "#F2B8B5"
+    iconColor: "#601410"
+  - id: "el_1797026300224_rpl"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "shape"
+    name: "Сквиркл"
+    shapeId: "squircle"
+    x: 71
+    y: 40
+    w: 198
+    h: 190
+    color: "#4F378B"
+    strokeWidth: 0
+    strokeColor: "#FFFFFF"
+  - id: "el_1797026329043_32o"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "icon"
+    name: "Иконка skip_previous"
+    iconName: "skip_previous"
+    x: 75
+    y: 302
+    w: 56
+    h: 56
+    color: "#F2B8B5"
+  - id: "el_1797026338980_dav"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "icon"
+    name: "Иконка skip_next"
+    iconName: "skip_next"
+    x: 208
+    y: 302
+    w: 56
+    h: 56
+    color: "#F2B8B5"
+  - id: "el_1797026374116_md7"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "slider"
+    name: "Волнистый слайдер"
+    value: 65
+    x: 60
+    y: 373
+    w: 220
+    h: 36
+    accentColor: "#F2B8B5"
+  - id: "el_1797026388542_kkk"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "text"
+    name: "Текст"
+    text: "Название трека"
+    x: 70
+    y: 235
+    w: 200
+    h: 42
+    fontSize: 24
+    fontWeight: 700
+    color: "#E6E0E9"
+    align: "center"
+  - id: "el_1797031687559_o8t"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "shape"
+    name: "Фестон 8"
+    shapeId: "scallop8"
+    x: 85
+    y: 99
+    w: 120
+    h: 120
+    color: "#F2B8B5"
+    strokeWidth: 0
+    strokeColor: "#FFFFFF"
+  - id: "el_1797031700586_lsn"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "shape"
+    name: "Фестон 8"
+    shapeId: "scallop8"
+    x: 141
+    y: 56
+    w: 120
+    h: 120
+    color: "#8C1D18"
+    strokeWidth: 0
+    strokeColor: "#FFFFFF"
+  - id: "el_1797031771507_sqx"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "icon"
+    name: "Иконка headphones"
+    iconName: "headphones"
+    x: 19
+    y: 226
+    w: 58
+    h: 56
+    color: "#F2B8B5"
+  - id: "el_1797031848276_et5"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "status"
+    name: "Статус В сети"
+    online: false
+    labelOnline: "В сети"
+    labelOffline: "Не в сети"
+    x: 149
+    y: 507
+    w: 142
+    h: 43
+    bgColor: "#253129"
+    dotColor: "#4ADE80"
+    textColor: "#D1FAE5"
+  - id: "el_1797031895375_3rv"
+    rotation: 0
+    opacity: 1
+    locked: false
+    type: "text"
+    name: "Текст"
+    text: "Автор"
+    x: 52
+    y: 506
+    w: 85
+    h: 42
+    fontSize: 24
+    fontWeight: 700
+    color: "#F2B8B5"
+    align: "flex-start"
